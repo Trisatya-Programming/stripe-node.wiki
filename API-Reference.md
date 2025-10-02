@@ -1,4 +1,3 @@
-## INTRODUCTION
 This page provides a reference guide using the **stripe-node** library.
 
 ## INSTALLATION
