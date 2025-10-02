@@ -4,5 +4,5 @@ This page provides a reference guide using the **stripe-node** library.
 ```bash
 npm install stripe
 
-## INITIALIZATION
+### INITIALIZATION
 const stripe = require('stripe')('your_api_key_here');
